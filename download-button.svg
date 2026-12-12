@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFB81F"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="8" y="8" width="584" height="160" rx="80"/></clipPath>
+  </defs>
+  <rect x="8" y="24" width="584" height="160" rx="80" fill="#B35F00"/>
+  <rect x="8" y="8" width="584" height="160" rx="80" fill="url(#bg)"/>
+  <g clip-path="url(#clip)">
+    <rect x="-150" y="8" width="110" height="160" fill="url(#shine)" transform="skewX(-20)">
+      <animate attributeName="x" from="-150" to="760" dur="3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <circle cx="98" cy="88" r="54" fill="#3A46FF"/>
+  <path d="M98 58 v44 m-20 -17 l20 20 l20 -20" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M74 126 h48" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <text x="172" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#2A1D00">Download APK</text>
+  <text x="174" y="130" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#2A1D00" opacity="0.8">SarvaTech v1.0  •  Free  •  40 MB</text>
+</svg>
