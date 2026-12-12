@@ -13,7 +13,7 @@
 
 <br>
 
-<a href="https://github.com/Abhi-755/ServaTech/releases/download/untagged-2f986daba245bf504b99/SarvaTech_1.0.apk">
+<a href="https://github.com/Abhi-755/ServaTech/releases/latest/download/SarvaTech_1.0.apk">
   <img src="https://img.shields.io/badge/%E2%AC%87%20%20DOWNLOAD%20APK%20%20%E2%AC%87-SarvaTech%20v1.0-FFB81F?style=for-the-badge&labelColor=3A46FF&logo=android&logoColor=white" height="95" alt="Download APK">
 </a>
 
@@ -150,47 +150,4 @@ Yes. Download and use are both free.
 <details>
 <summary><b>Why does the app ask for the microphone?</b></summary>
 <br>
-Only for the voice feature. You can disable it anytime from your phone Settings.
-</details>
-
-<details>
-<summary><b>Which phones are supported?</b></summary>
-<br>
-Any Android phone running Android 7.0 or newer.
-</details>
-
-<details>
-<summary><b>How do I delete my account?</b></summary>
-<br>
-Email us at the address below and we will remove your account and data.
-</details>
-
----
-
-## 🛡️ Privacy
-
-Read our [Privacy Policy](https://YOUR-PRIVACY-POLICY-LINK) to see what we collect and why.
-
----
-
-## 📬 Contact
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-your@email.com-3A46FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
-[![Website](https://img.shields.io/badge/Website-Visit-FFB81F?style=for-the-badge&logo=googlechrome&logoColor=black)](https://your-website.com)
-[![Instagram](https://img.shields.io/badge/Instagram-@yourhandle-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/yourhandle)
-
-Found a bug or have an idea? [Open an issue](../../issues).
-
-<br>
-
-### ⭐ Like SarvaTech? Star this repo!
-
-Made with ❤️ in India
-
-**© 2026 SarvaTech. All rights reserved.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:3A46FF,50:6A2BFF,100:FFB81F&section=footer" width="100%" alt="">
-
-</div>
+Only for the voice feature. You can disable
