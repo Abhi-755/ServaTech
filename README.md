@@ -104,13 +104,9 @@
 
 <div align="center">
 
-| Home | Chat | Reels | AI |
-|:---:|:---:|:---:|:---:|
-| <img src="screenshots/home.png" width="160"> | <img src="screenshots/chat.png" width="160"> | <img src="screenshots/reels.png" width="160"> | <img src="screenshots/ai.png" width="160"> |
+<img src="IMG_20261211_074648_121.jpg" width="300" alt="SarvaTech screenshot">
 
 </div>
-
-> Put your screenshots in a `screenshots` folder with these names, or edit the paths above.
 
 ---
 
