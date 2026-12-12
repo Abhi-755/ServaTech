@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:3A46FF,50:6A2BFF,100:FFB81F&text=SarvaTech&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Sab%20kuch.%20Ek%20app%20mein.&descSize=24&descAlignY=60" width="100%" alt="SarvaTech">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FFB81F&center=true&vCenter=true&width=520&lines=Chat+with+friends;Watch+reels+%26+post+stories;Ask+AI%2C+make+images;Keep+your+files+in+the+cloud" alt="Typing tagline">
-
 <br><br>
 
 ![Version](https://img.shields.io/badge/version-1.0-3A46FF?style=for-the-badge)
@@ -14,7 +12,7 @@
 <br>
 
 <a href="https://github.com/Abhi-755/ServaTech/releases/latest/download/SarvaTech_1.0.apk">
-  <img src="https://img.shields.io/badge/%E2%AC%87%20%20DOWNLOAD%20APK%20%20%E2%AC%87-SarvaTech%20v1.0-FFB81F?style=for-the-badge&labelColor=3A46FF&logo=android&logoColor=white" height="95" alt="Download APK">
+  <img src="download-button.svg" width="340" alt="Download SarvaTech APK">
 </a>
 
 <br>
@@ -150,4 +148,47 @@ Yes. Download and use are both free.
 <details>
 <summary><b>Why does the app ask for the microphone?</b></summary>
 <br>
-Only for the voice feature. You can disable
+Only for the voice feature. You can disable it anytime from your phone Settings.
+</details>
+
+<details>
+<summary><b>Which phones are supported?</b></summary>
+<br>
+Any Android phone running Android 7.0 or newer.
+</details>
+
+<details>
+<summary><b>How do I delete my account?</b></summary>
+<br>
+Email us at the address below and we will remove your account and data.
+</details>
+
+---
+
+## 🛡️ Privacy
+
+Read our [Privacy Policy](https://YOUR-PRIVACY-POLICY-LINK) to see what we collect and why.
+
+---
+
+## 📬 Contact
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-your@email.com-3A46FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![Website](https://img.shields.io/badge/Website-Visit-FFB81F?style=for-the-badge&logo=googlechrome&logoColor=black)](https://your-website.com)
+[![Instagram](https://img.shields.io/badge/Instagram-@yourhandle-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/yourhandle)
+
+Found a bug or have an idea? [Open an issue](../../issues).
+
+<br>
+
+### ⭐ Like SarvaTech? Star this repo!
+
+Made with ❤️ in India
+
+**© 2026 SarvaTech. All rights reserved.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:3A46FF,50:6A2BFF,100:FFB81F&section=footer" width="100%" alt="">
+
+</div>
