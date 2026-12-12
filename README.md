@@ -11,7 +11,7 @@
 
 <br>
 
-<a href="https://github.com/Abhi-755/ServaTech/releases/download/untagged-2f986daba245bf504b99/SarvaTech_1.0.apk">
+<a href="https://github.com/Abhi-755/ServaTech/releases/download/v1.0/SarvaTech_1.0.apk">
   <img src="download-button.svg" width="340" alt="Download SarvaTech APK">
 </a>
 
