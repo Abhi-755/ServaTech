@@ -13,8 +13,8 @@
 
 <br>
 
-<a href="https://YOUR-DOWNLOAD-LINK-HERE/SarvaTech_1_0.apk">
-  <img src="https://img.shields.io/badge/%E2%AC%87%20%20DOWNLOAD%20APK%20%20%E2%AC%87-SarvaTech%20v1.0-FFB81F?style=for-the-badge&labelColor=3A46FF&logo=android&logoColor=white" height="64" alt="Download APK">
+<a href="https://github.com/Abhi-755/ServaTech/releases/download/untagged-2f986daba245bf504b99/SarvaTech_1.0.apk">
+  <img src="https://img.shields.io/badge/%E2%AC%87%20%20DOWNLOAD%20APK%20%20%E2%AC%87-SarvaTech%20v1.0-FFB81F?style=for-the-badge&labelColor=3A46FF&logo=android&logoColor=white" height="95" alt="Download APK">
 </a>
 
 <br>
@@ -196,3 +196,5 @@ Made with ❤️ in India
 **© 2026 SarvaTech. All rights reserved.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:3A46FF,50:6A2BFF,100:FFB81F&section=footer" width="100%" alt="">
+
+</div>
