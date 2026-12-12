@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="banner.svg" alt="SarvaTech" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:3A46FF,50:6A2BFF,100:FFB81F&text=SarvaTech&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Sab%20kuch.%20Ek%20app%20mein.&descSize=24&descAlignY=60" width="100%" alt="SarvaTech">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FFB81F&center=true&vCenter=true&width=520&lines=Chat+with+friends;Watch+reels+%26+post+stories;Ask+AI%2C+make+images;Keep+your+files+in+the+cloud" alt="Typing tagline">
 
 <br><br>
 
@@ -12,12 +14,16 @@
 <br>
 
 <a href="https://YOUR-DOWNLOAD-LINK-HERE/SarvaTech_1_0.apk">
-  <img src="download-button.svg" width="380" alt="Download SarvaTech APK">
+  <img src="https://img.shields.io/badge/%E2%AC%87%20%20DOWNLOAD%20APK%20%20%E2%AC%87-SarvaTech%20v1.0-FFB81F?style=for-the-badge&labelColor=3A46FF&logo=android&logoColor=white" height="64" alt="Download APK">
 </a>
+
+<br>
+
+<sub>Free &bull; No sign-up needed to install &bull; Android 7.0+</sub>
 
 <br><br>
 
-[Features](#-features) · [Install](#-how-to-install) · [Screenshots](#-screenshots) · [FAQ](#-faq) · [Contact](#-contact)
+[Features](#-features) &nbsp;|&nbsp; [Install](#-how-to-install) &nbsp;|&nbsp; [Screenshots](#-screenshots) &nbsp;|&nbsp; [FAQ](#-faq) &nbsp;|&nbsp; [Contact](#-contact)
 
 </div>
 
@@ -27,7 +33,7 @@
 
 **SarvaTech** (*sarva* = "all") is one Android app for everything you do online. Chat with friends, watch reels, post stories, ask an AI, make images and keep your files in the cloud. No more juggling five apps.
 
-> **Free. No ads in the way. Just open and use.**
+> **Free. Simple. Just open and use.**
 
 ---
 
@@ -189,4 +195,4 @@ Made with ❤️ in India
 
 **© 2026 SarvaTech. All rights reserved.**
 
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:3A46FF,50:6A2BFF,100:FFB81F&section=footer" width="100%" alt="">
