@@ -1,53 +1,96 @@
 <div align="center">
 
-# 🚀 SarvaTech
+<img src="banner.svg" alt="SarvaTech" width="100%">
 
-### One app. Chat, Reels, Stories, AI & Cloud, all in one place.
+<br><br>
 
-![Version](https://img.shields.io/badge/version-1.0-blue?style=for-the-badge)
-![Platform](https://img.shields.io/badge/platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Size](https://img.shields.io/badge/size-~40%20MB-orange?style=for-the-badge)
-![Price](https://img.shields.io/badge/price-Free-brightgreen?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.0-3A46FF?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Size](https://img.shields.io/badge/size-~40%20MB-FFB81F?style=for-the-badge)
+![Price](https://img.shields.io/badge/price-FREE-brightgreen?style=for-the-badge)
 
 <br>
 
-[![Download APK](https://img.shields.io/badge/⬇️%20DOWNLOAD%20APK-SarvaTech%20v1.0-success?style=for-the-badge&logo=android)](https://YOUR-DOWNLOAD-LINK-HERE/SarvaTech_1_0.apk)
+<a href="https://YOUR-DOWNLOAD-LINK-HERE/SarvaTech_1_0.apk">
+  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%20DOWNLOAD%20APK%20%20%E2%AC%87%EF%B8%8F-SarvaTech%20v1.0-FFB81F?style=for-the-badge&labelColor=3A46FF&logo=android&logoColor=white" height="60" alt="Download APK">
+</a>
+
+<br><br>
+
+[Features](#-features) · [Install](#-how-to-install) · [Screenshots](#-screenshots) · [FAQ](#-faq) · [Contact](#-contact)
 
 </div>
 
 ---
 
-## ✨ About
+## 👋 What is SarvaTech?
 
-**SarvaTech** is an all-in-one social and AI app for Android. Talk to friends, share moments, create with AI, and keep your files safe in the cloud, without switching between five different apps.
+**SarvaTech** (*sarva* = "all") is one Android app for everything you do online. Chat with friends, watch reels, post stories, ask an AI, make images and keep your files in the cloud. No more juggling five apps.
+
+> **Free. No ads in the way. Just open and use.**
 
 ---
 
 ## 🔥 Features
 
-| | Feature | What it does |
-|---|---|---|
-| 💬 | **Chat** | Fast, simple messaging with your people |
-| 🎬 | **Reels** | Watch and share short videos |
-| 📸 | **Stories** | Share moments that fade away |
-| 🤖 | **AI Assistant** | Ask anything, get quick answers |
-| 🎨 | **AI Image Generator** | Turn your ideas into images |
-| 🎙️ | **Voice** | Talk to the app using your voice |
-| ☁️ | **Cloud** | Store and access your files anywhere |
-| 📂 | **My Data** | Manage everything you've saved |
-| 👤 | **Profile** | Your own personalised space |
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h3>💬 Chat</h3>
+      Fast and simple messaging with your people
+    </td>
+    <td align="center" width="33%">
+      <h3>🎬 Reels</h3>
+      Watch and share short videos
+    </td>
+    <td align="center" width="33%">
+      <h3>📸 Stories</h3>
+      Share moments that fade away
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>🤖 AI Assistant</h3>
+      Ask anything, get answers instantly
+    </td>
+    <td align="center">
+      <h3>🎨 AI Images</h3>
+      Type an idea, get an image
+    </td>
+    <td align="center">
+      <h3>🎙️ Voice</h3>
+      Talk to the app with your voice
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>☁️ Cloud</h3>
+      Open your files from anywhere
+    </td>
+    <td align="center">
+      <h3>📂 My Data</h3>
+      Manage everything you saved
+    </td>
+    <td align="center">
+      <h3>👤 Profile</h3>
+      Your own personal space
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📲 Installation
+## 📲 How to install
 
-1. **Download** the latest APK from the button above or the [Releases](../../releases) page.
-2. Open the downloaded file.
-3. If asked, allow **"Install unknown apps"** for your browser or file manager.
-   *(Settings → Apps → Special access → Install unknown apps)*
-4. Tap **Install** and open **SarvaTech** 🎉
+| Step | What to do |
+|:---:|---|
+| **1** | Tap the **Download APK** button above |
+| **2** | Open the downloaded file from your notifications or Downloads |
+| **3** | If asked, allow **Install unknown apps** for your browser |
+| **4** | Tap **Install**, then open **SarvaTech** 🎉 |
 
-> 💡 **Tip:** If Play Protect shows a warning, tap *"More details" → "Install anyway"*. The app is safe, it just isn't on the Play Store yet.
+> [!TIP]
+> If Play Protect shows a warning, tap **More details → Install anyway**. SarvaTech is not on the Play Store yet, so Android shows this for any app from outside it.
 
 ---
 
@@ -57,36 +100,30 @@
 
 | Home | Chat | Reels | AI |
 |:---:|:---:|:---:|:---:|
-| *add image* | *add image* | *add image* | *add image* |
+| <img src="screenshots/home.png" width="160"> | <img src="screenshots/chat.png" width="160"> | <img src="screenshots/reels.png" width="160"> | <img src="screenshots/ai.png" width="160"> |
 
 </div>
 
-> Replace the placeholders with your screenshots, e.g. `![Home](screenshots/home.png)`
+> Put your screenshots in a `screenshots` folder with these names, or edit the paths above.
 
 ---
 
 ## 🔐 Permissions
 
-| Permission | Why we need it |
+| Permission | Why |
 |---|---|
-| 🌐 Internet | To chat, load reels and use AI features |
-| 🎤 Microphone | For voice features only, never used in the background |
+| 🌐 **Internet** | Chat, reels and AI need a connection |
+| 🎤 **Microphone** | Only for voice features. You can turn it off anytime in Settings |
 
 ---
 
-## 📋 Requirements
+## 🧰 Built with
 
-- Android 7.0 or higher
-- Internet connection
-- ~100 MB free storage
-
----
-
-## 🛡️ Privacy
-
-Your privacy matters. Read our [Privacy Policy](https://YOUR-PRIVACY-POLICY-LINK) to see what data we collect and how it is used.
-
-To delete your account and data, contact us at the email below.
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 ---
 
@@ -94,29 +131,59 @@ To delete your account and data, contact us at the email below.
 
 - [x] v1.0: Chat, Reels, Stories, AI, Cloud
 - [ ] Play Store release
-- [ ] Notifications improvements
 - [ ] Dark mode
+- [ ] Better notifications
 - [ ] More AI tools
 
 ---
 
-## 🐞 Found a bug or have an idea?
+## ❓ FAQ
 
-Open an [Issue](../../issues) or write to us. We read everything.
+<details>
+<summary><b>Is SarvaTech free?</b></summary>
+<br>
+Yes. Download and use are both free.
+</details>
+
+<details>
+<summary><b>Why does the app ask for the microphone?</b></summary>
+<br>
+Only for the voice feature. You can disable it anytime from your phone Settings.
+</details>
+
+<details>
+<summary><b>Which phones are supported?</b></summary>
+<br>
+Any Android phone running Android 7.0 or newer.
+</details>
+
+<details>
+<summary><b>How do I delete my account?</b></summary>
+<br>
+Email us at the address below and we will remove your account and data.
+</details>
+
+---
+
+## 🛡️ Privacy
+
+Read our [Privacy Policy](https://YOUR-PRIVACY-POLICY-LINK) to see what we collect and why.
 
 ---
 
 ## 📬 Contact
 
-- 📧 Email: **your@email.com**
-- 🌐 Website: **https://your-website.com**
-- 📸 Instagram: **@yourhandle**
-
----
-
 <div align="center">
 
-### ⭐ If you like SarvaTech, give this repo a star!
+[![Email](https://img.shields.io/badge/Email-your@email.com-3A46FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![Website](https://img.shields.io/badge/Website-Visit-FFB81F?style=for-the-badge&logo=googlechrome&logoColor=black)](https://your-website.com)
+[![Instagram](https://img.shields.io/badge/Instagram-@yourhandle-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/yourhandle)
+
+Found a bug or have an idea? [Open an issue](../../issues).
+
+<br>
+
+### ⭐ Like SarvaTech? Star this repo!
 
 Made with ❤️ in India
 
