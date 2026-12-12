@@ -12,7 +12,7 @@
 <br>
 
 <a href="https://YOUR-DOWNLOAD-LINK-HERE/SarvaTech_1_0.apk">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%20DOWNLOAD%20APK%20%20%E2%AC%87%EF%B8%8F-SarvaTech%20v1.0-FFB81F?style=for-the-badge&labelColor=3A46FF&logo=android&logoColor=white" height="60" alt="Download APK">
+  <img src="download-button.svg" width="380" alt="Download SarvaTech APK">
 </a>
 
 <br><br>
